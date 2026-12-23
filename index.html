@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The official website of Letonism.">
+<title>Letonism | Official Website</title>
+<link rel="icon" href="https://taichi1129.github.io/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #10243b;
+  --gold: #b69a61;
+  --paper: #f7f6f1;
+  --ink: #202a34;
+  --muted: #687481;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Source Sans 3", sans-serif;
+  line-height: 1.7;
+}
+header, footer {
+  background: var(--navy);
+  color: #fff;
+}
+header { border-bottom: 4px solid var(--gold); }
+.wrap {
+  width: min(1080px, calc(100% - 40px));
+  margin: auto;
+}
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 0;
+}
+.brand {
+  font: 700 1.15rem "Libre Baskerville", serif;
+  color: #fff;
+  text-decoration: none;
+}
+nav {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+nav a, .lang a {
+  color: #f2ead8;
+  text-decoration: none;
+}
+nav a:hover, .lang a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+.lang {
+  font-size: .9rem;
+  white-space: nowrap;
+}
+.lang a[aria-current=page] {
+  font-weight: 700;
+  color: #fff;
+}
+.hero {
+  padding: 86px 0 78px;
+  background: linear-gradient(120deg, #10243b, #1b3851);
+  color: #fff;
+}
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: .18em;
+  color: #d4bd8b;
+  font-size: .78rem;
+  font-weight: 700;
+}
+h1, h2, h3 {
+  font-family: "Libre Baskerville", serif;
+  line-height: 1.35;
+}
+.hero h1 {
+  font-size: clamp(2.3rem, 6vw, 4.3rem);
+  max-width: 800px;
+  margin: 16px 0;
+}
+.hero p {
+  font-size: 1.2rem;
+  color: #e2e8ec;
+  max-width: 680px;
+}
+.button {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 11px 19px;
+  border: 1px solid var(--gold);
+  color: #fff;
+  text-decoration: none;
+}
+main { padding: 56px 0; }
+.intro {
+  max-width: 760px;
+  margin-bottom: 44px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+.panel {
+  background: #fff;
+  padding: 28px;
+  border-top: 3px solid var(--gold);
+  box-shadow: 0 8px 24px #10243b0d;
+}
+.panel h2 {
+  font-size: 1.35rem;
+  color: var(--navy);
+  margin-top: 0;
+}
+.wide { grid-column: 1 / -1; }
+.small {
+  color: var(--muted);
+  font-size: .95rem;
+}
+footer {
+  padding: 28px 0;
+  font-size: .9rem;
+}
+@media (max-width: 700px) {
+  .top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .grid { grid-template-columns: 1fr; }
+  .wide { grid-column: auto; }
+  .hero { padding: 62px 0; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="./index.html">LETONISM</a>
+    <nav aria-label="Main navigation">
+      <a href="#faith" data-i18n="navFaith">Faith</a>
+      <a href="#conscience" data-i18n="navConscience">Conscience</a>
+      <a href="#marriage" data-i18n="navMarriage">Marriage</a>
+      <a href="article/index.html" data-i18n="navArticles">Articles</a>
+      <a href="https://letonism.github.io/letonic/" data-i18n="navLanguage">Letonic</a>
+    </nav>
+    <div class="lang">
+      <a href="?lang=en" data-lang="en">EN</a> /
+      <a href="?lang=ja" data-lang="ja">日本語</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow" data-i18n="eyebrow">The official website of Letonism</div>
+    <h1 data-i18n="heroTitle">Faith guided by conscience.</h1>
+    <p data-i18n="heroText">A faith that calls people to seek what is righteous, to think carefully, and to live in peace.</p>
+    <a class="button" href="article/index.html" data-i18n="heroButton">Read the articles</a>
+  </div>
+</section>
+
+<main class="wrap">
+  <section class="intro">
+    <h2 data-i18n="welcomeTitle">Welcome</h2>
+    <p data-i18n="welcomeText">This website introduces the faith, teachings, and language associated with the Leton community. It is intended as a place to learn about the tradition and its principles.</p>
+  </section>
+
+  <div class="grid">
+    <section class="panel" id="faith">
+      <h2 data-i18n="faithTitle">Faith and responsibility</h2>
+      <p data-i18n="faithText">Faith does not require a person to abandon moral judgement. Belief in the Lord and blind obedience to every command are not the same. Each person must consider good and evil and seek the righteous path.</p>
+    </section>
+
+    <section class="panel" id="conscience">
+      <h2 data-i18n="conscienceTitle">Conscience and peace</h2>
+      <p data-i18n="conscienceText">Conscience matters in the practice of faith. The pursuit of peace and the thoughtful treatment of others are central themes of the teachings presented here.</p>
+    </section>
+
+    <section class="panel wide" id="marriage">
+      <h2 data-i18n="marriageTitle">Jama: a lifelong covenant</h2>
+      <p data-i18n="marriageText">Jama is understood as a sacred, lifelong covenant made freely before Erve. It is open to couples regardless of sex and is grounded in mutual faithfulness, respect, and support. Divorce is not permitted, and remarriage while one's spouse is living is not permitted.</p>
+    </section>
+
+    <section class="panel">
+      <h2 data-i18n="languageTitle">The Letonic language</h2>
+      <p data-i18n="languageText">Explore the language associated with the Leton community through its grammar and vocabulary references.</p>
+      <p>
+        <a href="https://letonism.github.io/letonic/" data-i18n="grammarLink">Grammar and language reference</a>
+        ·
+        <a href="https://letonism.github.io/letonic/words.html" data-i18n="dictionaryLink">Dictionary</a>
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2 data-i18n="articlesTitle">Articles and publications</h2>
+      <p data-i18n="articlesText">Read longer articles in English or Japanese. Translated editions share the same article number.</p>
+      <p><a href="article/index.html" data-i18n="articlesLink">Browse the article archive</a></p>
+    </section>
+  </div>
+
+  <p class="small" style="margin-top:34px" data-i18n="note">The Leton community, its language, and its faith are presented as a distinct tradition; this does not imply that other peoples are lesser or less fully human.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span data-i18n="footer">Official website of Letonism</span>
+    ·
+    <a href="https://github.com/leton-ofcl" style="color:#f2ead8">GitHub</a>
+  </div>
+</footer>
+
+<script>
+const T = {
+  en: {
+    navFaith: "Faith",
+    navConscience: "Conscience",
+    navMarriage: "Marriage",
+    navArticles: "Articles",
+    navLanguage: "Letonic",
+    eyebrow: "The official website of Letonism",
+    heroTitle: "Faith guided by conscience.",
+    heroText: "A faith that calls people to seek what is righteous, to think carefully, and to live in peace.",
+    heroButton: "Read the articles",
+    welcomeTitle: "Welcome",
+    welcomeText: "This website introduces the faith, teachings, and language associated with the Leton community. It is intended as a place to learn about the tradition and its principles.",
+    faithTitle: "Faith and responsibility",
+    faithText: "Faith does not require a person to abandon moral judgement. Belief in the Lord and blind obedience to every command are not the same. Each person must consider good and evil and seek the righteous path.",
+    conscienceTitle: "Conscience and peace",
+    conscienceText: "Conscience matters in the practice of faith. The pursuit of peace and the thoughtful treatment of others are central themes of the teachings presented here.",
+    marriageTitle: "Jama: a lifelong covenant",
+    marriageText: "Jama is understood as a sacred, lifelong covenant made freely before Erve. It is open to couples regardless of sex and is grounded in mutual faithfulness, respect, and support. Divorce is not permitted, and remarriage while one's spouse is living is not permitted.",
+    languageTitle: "The Letonic language",
+    languageText: "Explore the language associated with the Leton community through its grammar and vocabulary references.",
+    grammarLink: "Grammar and language reference",
+    dictionaryLink: "Dictionary",
+    articlesTitle: "Articles and publications",
+    articlesText: "Read longer articles in English or Japanese. Translated editions share the same article number.",
+    articlesLink: "Browse the article archive",
+    note: "The Leton community, its language, and its faith are presented as a distinct tradition; this does not imply that other peoples are lesser or less fully human.",
+    footer: "Official website of Letonism"
+  },
+  ja: {
+    navFaith: "信仰",
+    navConscience: "良心",
+    navMarriage: "婚姻",
+    navArticles: "記事",
+    navLanguage: "レトン語",
+    eyebrow: "レトン教公式ウェブサイト",
+    heroTitle: "良心に導かれる信仰。",
+    heroText: "正しき道を求め、深く考え、平和に生きることを呼びかける信仰。",
+    heroButton: "記事を読む",
+    welcomeTitle: "ようこそ",
+    welcomeText: "このウェブサイトでは、レトンの共同体に結びつく信仰、教え、言語を紹介します。その伝統と原則を知るための場所です。",
+    faithTitle: "信仰と責任",
+    faithText: "信仰とは、道徳的判断を放棄することではありません。主を信じることと、あらゆる命令に盲目的に従うことは同じではありません。一人ひとりが善悪を考え、正しき道を求めなければなりません。",
+    conscienceTitle: "良心と平和",
+    conscienceText: "信仰を実践するうえで、良心は重要です。平和を追求し、他者を思慮深く扱うことは、ここで紹介する教えの中心的なテーマです。",
+    marriageTitle: "ヤマ：生涯にわたる誓約",
+    marriageText: "ヤマは、エルヴェの前で自由な意思により結ばれる、神聖で生涯にわたる誓約とされています。性別を問わず結ぶことができ、相互の誠実さ、尊重、支え合いを基礎とします。離婚は認められず、配偶者が存命中の再婚も認められません。",
+    languageTitle: "レトン語",
+    languageText: "文法資料と語彙資料を通じて、レトンの共同体に結びつく言語を学べます。",
+    grammarLink: "文法・言語資料",
+    dictionaryLink: "辞書",
+    articlesTitle: "記事・刊行物",
+    articlesText: "英語または日本語で記事を読めます。翻訳版には共通の記事番号が付されます。",
+    articlesLink: "記事一覧を見る",
+    note: "レトンの共同体、その言語および信仰は独自の伝統として紹介されますが、それは他の民族が劣る、あるいは人間として劣っていることを意味しません。",
+    footer: "レトン教公式ウェブサイト"
+  }
+};
+
+const lang = new URLSearchParams(location.search).get("lang") === "ja" ? "ja" : "en";
+document.documentElement.lang = lang;
+
+document.querySelectorAll("[data-i18n]").forEach(element => {
+  const key = element.dataset.i18n;
+  if (T[lang][key]) element.textContent = T[lang][key];
+});
+
+document.querySelectorAll("[data-lang]").forEach(link => {
+  if (link.dataset.lang === lang) {
+    link.setAttribute("aria-current", "page");
+  }
+});
+
+document.querySelectorAll('a[href="article/index.html"]').forEach(link => {
+  link.href = "article/index.html?lang=" + lang;
+});
+</script>
+</body>
+</html>
